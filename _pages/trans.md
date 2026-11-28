@@ -14,7 +14,7 @@ permalink: /translations/
 
 <p style="text-align: end"><a href="https://poeditor.com/" target="_blank"><img src="https://github.com/SmartPack/SmartPack.github.io/blob/master/assets/pic013.png?raw=true" alt="" width="150" height="50" /></a></p>
 
-<p style="text-align: justify"><tab1>A big thanks to POEditor for approving free localization service for these applications, translation is now much more simple and enjoyable. Alternately, you can always download and translate the original language strings from GitHub as well. We already developed an application (<a href="{{ site.github.url }}/translator/" target="_self">The Translator</a>), which is designed to help users to translate their favourite applications within a mobile device.</tab1></p>
+<p style="text-align: justify"><tab1>A big thanks to POEditor for approving free localization service for these applications, translation is now much more simple and enjoyable. Alternately, you can always download and translate the original language strings from GitHub as well.</tab1></p>
 
 <h2 style="color: red; text-align: center">List of applications waiting for the volunteer translators</h2>
 * <a href="{{ site.github.url }}/PackageManager/" target="_blank">Package Manager</a> ! <a href="https://poeditor.com/join/project?hash=0CitpyI1Oc" target="_blank">POEditor Localization</a> ! <a href="https://github.com/SmartPack/PackageManager/blob/master/app/src/main/res/values/strings.xml" target="_blank">Download String</a>
