@@ -10,7 +10,7 @@ permalink: /donation/
 
 <h2 style="color: blue">Donations</h2>
 
-<p style="text-align: justify;"><tab1>If you like to appreciate my efforts to provide all these applications (a lot at the time of last updating this page on July 21, 2021) entirely free, non-intrusive and without Ads, please consider supporting the development in some way. Maintaining all these projects takes the most majority of free time in my life. So, each and every support from the android community will be hugely appreciated. Currently, I can accept donations via a number of methods, and are</tab1></p>
+<p style="text-align: justify;"><tab1>If you like to appreciate my efforts to provide all these applications (a lot at the time of last updating this page on November 28, 2026) entirely free, non-intrusive and without Ads, please consider supporting the development in some way. Maintaining all these projects takes the most majority of free time in my life. So, each and every support from the android community will be hugely appreciated. Currently, I can accept donations via a number of methods, and are</tab1></p>
 
 {% include donations.html %}
 
